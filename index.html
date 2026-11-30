@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCK 시즌 1 결산 리포트</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="롤붕이 24명의 한 달 · 61판, 약 33시간. 내 어워즈, 라이벌, 챔피언 순위, 롤BTI까지 한 권으로.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LCK · LOL Champions K-직장인">
+<meta property="og:title" content="LCK 시즌 1 결산 리포트">
+<meta property="og:description" content="롤붕이 24명의 한 달 · 61판, 약 33시간. 내 어워즈, 라이벌, 챔피언 순위, 롤BTI까지 한 권으로.">
+<meta property="og:image" content="https://uwon0415.github.io/lck-s1-report-7k3q/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1018">
+
+<style>
+  :root{
+    --bg:#0a1018; --panel:#101a27; --ink:#f1e6d3; --muted:#8a97a8;
+    --gold:#c9a96a; --teal:#00c9b7; --line:#243245;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{
+    text-align:center; padding:56px 16px 28px;
+    background:radial-gradient(900px 300px at 70% -10%, #1b3a55 0%, transparent 70%);
+  }
+  .eyebrow{color:var(--teal); letter-spacing:.28em; font-weight:700; font-size:13px}
+  h1{margin:12px 0 8px; font-size:clamp(30px,6vw,52px); line-height:1.15}
+  h1 b{color:var(--gold)}
+  .sub{color:var(--muted); font-size:15px}
+  .actions{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:22px}
+  .btn{
+    display:inline-block; padding:11px 18px; border-radius:10px; font-weight:700; font-size:14px;
+    text-decoration:none; border:1px solid var(--gold); color:var(--gold);
+  }
+  .btn.primary{background:var(--gold); color:#1a1408}
+  main{max-width:1100px; margin:0 auto; padding:8px 16px 72px}
+  figure{margin:0 0 20px}
+  figure img{
+    display:block; width:100%; height:auto; border-radius:12px;
+    border:1px solid var(--line); background:var(--panel);
+    aspect-ratio:16/9;
+  }
+  figcaption{color:var(--muted); font-size:12px; text-align:right; padding:6px 4px 0}
+  footer{text-align:center; color:var(--muted); font-size:13px; padding:0 16px 48px}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">LCK · LOL CHAMPIONS K-직장인</div>
+  <h1>시즌 1 <b>결산</b></h1>
+  <div class="sub">2026년 11월 · 롤붕이 24명의 한 달</div>
+  <div class="actions">
+    <a class="btn primary" href="LCK_season1_report.pdf" download="LCK_시즌1_리포트.pdf">PDF 내려받기</a>
+    <a class="btn" href="#p03">내 어워즈 찾기 (3쪽)</a>
+  </div>
+</header>
+
+<main id="slides"></main>
+
+<footer>LCK 시즌 1 리포트 · 이미지를 길게 누르거나 우클릭해서 저장할 수 있어요</footer>
+
+<script>
+  var m = document.getElementById('slides'), html = '';
+  for (var i = 1; i <= 19; i++) {
+    var n = (i < 10 ? '0' : '') + i;
+    html += '<figure id="p' + n + '"><img src="img/p' + n + '.jpg" alt="리포트 ' + i + '쪽"' +
+            (i > 2 ? ' loading="lazy"' : '') + '><figcaption>' + i + ' / 19</figcaption></figure>';
+  }
+  m.innerHTML = html;
+</script>
+</body>
+</html>
